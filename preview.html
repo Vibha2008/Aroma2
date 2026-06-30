@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aroma Cafe | Cozy Coffee Shop</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#faf7f2;
+color:#333;
+line-height:1.6;
+}
+
+.container{
+width:90%;
+max-width:1200px;
+margin:auto;
+}
+
+/* Navigation */
+
+nav{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+background:rgba(48,32,21,.95);
+backdrop-filter:blur(8px);
+z-index:1000;
+}
+
+nav .container{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 0;
+}
+
+.logo{
+font-size:28px;
+font-weight:700;
+color:#fff;
+}
+
+.logo span{
+color:#d8a15d;
+}
+
+nav ul{
+display:flex;
+gap:25px;
+list-style:none;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-weight:500;
+transition:.3s;
+}
+
+nav a:hover{
+color:#d8a15d;
+}
+
+/* Hero */
+
+.hero{
+height:100vh;
+background:
+linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+url("https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1600&q=80");
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+color:white;
+text-align:center;
+}
+
+.hero h1{
+font-size:60px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:20px;
+max-width:700px;
+margin:auto;
+}
+
+.btn{
+display:inline-block;
+margin-top:35px;
+padding:15px 35px;
+background:#d8a15d;
+color:white;
+text-decoration:none;
+border-radius:50px;
+font-weight:600;
+transition:.3s;
+}
+
+.btn:hover{
+background:#b37a37;
+transform:translateY(-3px);
+}
+
+/* Sections */
+
+section{
+padding:90px 0;
+}
+
+.section-title{
+text-align:center;
+font-size:38px;
+margin-bottom:20px;
+color:#4d3222;
+}
+
+.section-text{
+text-align:center;
+max-width:700px;
+margin:auto;
+margin-bottom:50px;
+color:#666;
+}
+
+/* About */
+
+.about-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:40px;
+align-items:center;
+}
+
+.about img{
+width:100%;
+border-radius:15px;
+}
+
+.about h3{
+font-size:30px;
+margin-bottom:20px;
+color:#4d3222;
+}
+
+/* Menu */
+
+.menu{
+background:#fff;
+}
+
+.menu-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+gap:25px;
+}
+
+.card{
+background:#faf7f2;
+padding:25px;
+border-radius:15px;
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card h3{
+color:#4d3222;
+margin-bottom:10px;
+}
+
+.price{
+font-size:22px;
+font-weight:bold;
+color:#b37a37;
+margin-top:15px;
+}
+
+/* Features */
+
+.features-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
+}
+
+.feature{
+background:white;
+padding:30px;
+border-radius:15px;
+text-align:center;
+box-shadow:0 8px 25px rgba(0,0,0,.08);
+}
+
+.feature h3{
+margin:15px 0;
+color:#4d3222;
+}
+
+.feature span{
+font-size:45px;
+}
+
+/* Contact */
+
+.contact{
+background:#4d3222;
+color:white;
+text-align:center;
+}
+
+.contact h2{
+color:white;
+}
+
+.contact p{
+margin:10px 0;
+}
+
+footer{
+background:#2b1c12;
+color:#bbb;
+text-align:center;
+padding:20px;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:40px;
+}
+
+.hero p{
+font-size:18px;
+}
+
+nav ul{
+display:none;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+<div class="container">
+<div class="logo">Aroma<span>Cafe</span></div>
+
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#menu">Menu</a></li>
+<li><a href="#features">Why Us</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</div>
+</nav>
+
+<section class="hero">
+
+<div class="container">
+
+<h1>Fresh Coffee.<br>Warm Conversations.</h1>
+
+<p>
+A cozy coffee shop just steps away from the college campus—
+perfect for studying, relaxing, meeting friends, or enjoying your
+favorite handcrafted coffee.
+</p>
+
+<a href="#menu" class="btn">Explore Our Menu</a>
+
+</div>
+
+</section>
+
+<section class="about" id="about">
+
+<div class="container">
+
+<h2 class="section-title">Welcome to Aroma Cafe</h2>
+
+<p class="section-text">
+Your favorite neighborhood coffee spot serving handcrafted beverages,
+fresh pastries, and a comfortable space for students and coffee lovers.
+</p>
+
+<div class="about-grid">
+
+<img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?auto=format&fit=crop&w=900&q=80">
+
+<div>
+
+<h3>Made for Campus Life</h3>
+
+<p>
+Whether you're preparing for exams, catching up with classmates,
+or simply enjoying a peaceful coffee break, Aroma Cafe offers free Wi-Fi,
+comfortable seating, charging stations, and freshly brewed coffee all day.
+</p>
+
+<br>
+
+<p>
+Every cup is prepared using premium beans and served with a smile.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="menu" id="menu">
+
+<div class="container">
+
+<h2 class="section-title">Popular Menu</h2>
+
+<p class="section-text">
+Freshly brewed favorites loved by our regular customers.
+</p>
+
+<div class="menu-grid">
+
+<div class="card">
+<h3>☕ Cappuccino</h3>
+<p>Rich espresso with creamy steamed milk.</p>
+<div class="price">$4.50</div>
+</div>
+
+<div class="card">
+<h3>🥤 Cold Coffee</h3>
+<p>Refreshing iced coffee topped with whipped cream.</p>
+<div class="price">$4.00</div>
+</div>
+
+<div class="card">
+<h3>🥐 Butter Croissant</h3>
+<p>Freshly baked every morning.</p>
+<div class="price">$3.20</div>
+</div>
+
+<div class="card">
+<h3>🍰 Chocolate Brownie</h3>
+<p>Soft, warm and perfectly paired with coffee.</p>
+<div class="price">$3.80</div>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="features">
+
+<div class="container">
+
+<h2 class="section-title">Why Students Love Us</h2>
+
+<div class="features-grid">
+
+<div class="feature">
+<span>📶</span>
+<h3>Free Wi-Fi</h3>
+<p>Perfect for assignments, online classes and remote work.</p>
+</div>
+
+<div class="feature">
+<span>🔌</span>
+<h3>Charging Stations</h3>
+<p>Power outlets available at every table.</p>
+</div>
+
+<div class="feature">
+<span>🎵</span>
+<h3>Relaxing Ambience</h3>
+<p>Soft music and cozy interiors for productive study sessions.</p>
+</div>
+
+<div class="feature">
+<span>🚶</span>
+<h3>Near Campus</h3>
+<p>Only a short walk from the college entrance.</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="contact" id="contact">
+
+<div class="container">
+
+<h2 class="section-title">Visit Aroma Cafe</h2>
+
+<p>📍 College Street, Downtown</p>
+
+<p>📞 +1 (555) 123-4567</p>
+
+<p>✉ hello@aromacafe.com</p>
+
+<p><strong>Open Daily:</strong> 8:00 AM – 10:00 PM</p>
+
+<a href="#" class="btn">Order Online</a>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 Aroma Cafe. Crafted with ❤️ for coffee lovers.</p>
+
+</footer>
+
+</body>
+</html>
